@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Pytest & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# SQLite temporários de execução local
+*.db
+*.sqlite3
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+
+# Gabaritos do professor (nunca enviar para a branch dos alunos)
+**/GABARITO_PROFESSOR.md
+
+# Labs liberados gradualmente (remova/comente a linha para liberar na aula correspondente)
+lab02_fundamentos/
+lab03_unidade_mocks/
+lab04_integracao_sistema/
+lab05_automacao_cicd/
